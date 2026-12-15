@@ -1,6 +1,6 @@
 # Yield.xyz AgentKit — Plugins
 
-Five composable plugins for Claude Code and Grok Build. Each ships one skill; the base and builder auto-register the Yield.xyz MCP, while the connectors (Privy, MoonPay, Robinhood Chain) **depend on** the base and inherit its MCP (MoonPay also needs the MoonPay MCP via guided setup).
+Five composable plugins for Claude Code and Grok Build. The builder ships two skills, one for Earn and one for Borrow, and every other plugin ships one. The base and builder auto-register the Yield.xyz MCP, while the connectors (Privy, MoonPay, Robinhood Chain) **depend on** the base and inherit its MCP (MoonPay also needs the MoonPay MCP via guided setup).
 
 ```bash
 /plugin marketplace add stakekit/agentkit
@@ -30,13 +30,20 @@ The base plugin. Finds yields, inspects schemas, builds enter/exit/manage transa
 
 ### [`yield-xyz-agentkit-builder`](./yield-xyz-agentkit-builder/)
 
-**Build applications that integrate the Yield.xyz APIs.**
+**Build applications that integrate the Yield.xyz Earn and Borrow APIs.**
 
-Helps developers scaffold and build Yield.xyz integrations — generating code for DeFi yield (staking, lending, vaults, and real-world assets) across 85+ networks, and guiding architecture across REST integration, transaction signing, wallet connection, and fee monetization.
+Helps developers scaffold and build Yield.xyz integrations. Installing the plugin adds two skills:
+
+- `yield-xyz-agentkit-earn-builder` generates code for the Earn API, covering DeFi yield (staking, lending, vaults, and real-world assets) across 85+ networks, and guides architecture across REST integration, transaction signing, wallet connection, and fee monetization.
+- `yield-xyz-agentkit-borrow-builder` generates code for the Borrow API, which lets users supply collateral and borrow against it on Aave V3, SparkLend, Morpho Blue, and Lista on EVM networks. The user's own wallet signs every transaction.
+
+Lending to earn interest is Earn; borrowing against collateral is Borrow.
 
 ```bash
 /plugin install yield-xyz-agentkit-builder@agentkit
 ```
+
+Requires: a Yield.xyz project API key (https://dashboard.yield.xyz/login). The agent writes the code, installs dependencies, starts the app and reports its URLs. It never signs a transaction with your funds.
 
 ---
 
@@ -90,6 +97,8 @@ The same skills can be installed standalone (per-skill), without the plugin/MCP 
 npx skills add https://github.com/stakekit/agentkit
 ```
 
+The builder's two skills are listed separately, so pick the one you need: `yield-xyz-agentkit-earn-builder` for the Earn API or `yield-xyz-agentkit-borrow-builder` for the Borrow API.
+
 ---
 
 ## Which plugin should I use?
@@ -102,7 +111,7 @@ npx skills add https://github.com/stakekit/agentkit
 | Check balances | Yes | Yes | Yes |
 | Policy guarded | No | Yes | No |
 
-`yield-xyz-agentkit-builder` is separate — it generates integration code rather than running yields.
+`yield-xyz-agentkit-builder` is separate — it generates integration code rather than running yields. Installing it brings both builder skills: `yield-xyz-agentkit-earn-builder` for the Earn API and `yield-xyz-agentkit-borrow-builder` for the Borrow API.
 
 ## Related
 

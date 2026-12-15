@@ -1,7 +1,7 @@
 {
   "name": "yield-xyz-agentkit-builder",
   "version": "1.0.0",
-  "description": "Build applications that integrate the Yield.xyz API.",
+  "description": "Build applications that integrate the Yield.xyz Earn and Borrow APIs.",
   "author": {
     "name": "Yield.xyz",
     "url": "https://yield.xyz"
@@ -12,7 +12,9 @@
   "keywords": [
     "defi",
     "yield",
-    "sdk",
+    "earn",
+    "borrow",
+    "lending",
     "developer",
     "web3",
     "integration"
@@ -21,8 +23,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Yield.xyz AgentKit Builder",
-    "shortDescription": "Build Yield.xyz integrations",
-    "longDescription": "Scaffolds and writes code that integrates the Yield.xyz API for DeFi yield across 85+ networks — REST integration, transaction signing, and wallet connection.",
+    "shortDescription": "Build Yield.xyz Earn and Borrow integrations",
+    "longDescription": "Scaffolds and writes code that integrates the Yield.xyz Earn API for DeFi yield across 85+ networks and the Borrow API for supplying collateral and borrowing on Aave V3, SparkLend, Morpho Blue and Lista — REST integration, transaction signing, and wallet connection.",
     "category": "Finance",
     "capabilities": [
       "Interactive",
@@ -34,7 +36,8 @@
     "termsOfServiceURL": "https://docs.yield.xyz/docs/terms-of-use",
     "defaultPrompt": [
       "Scaffold a Yield.xyz integration in Next.js.",
-      "Generate code to enter an Aave position.",
+      "Generate code to supply USDC to Aave to earn yield.",
+      "Generate code to borrow USDC against ETH on Base with the Yield.xyz Borrow API.",
       "Show me how to sign and broadcast a Yield.xyz transaction."
     ],
     "brandColor": "#E0A800",
@@ -78,6 +81,12 @@
               "prompt": "List Yield.xyz example repos I can start from.",
               "tools_triggered": "yield_list_repos",
               "expected_behavior": "Lists public Yield.xyz repositories with descriptions."
+            },
+            {
+              "description": "Generate Borrow API code",
+              "prompt": "Generate code to borrow USDC against ETH on Base with the Yield.xyz Borrow API.",
+              "tools_triggered": "none",
+              "expected_behavior": "Generates REST code against https://borrow.yield.xyz/v1 that lists markets, builds a borrow action with a collateral leg, has the user's wallet sign each transaction in order, submits each hash and polls the action status."
             }
           ],
           "negative": [
