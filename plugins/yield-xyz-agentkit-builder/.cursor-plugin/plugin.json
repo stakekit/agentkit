@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Build apps on the Yield.xyz API. Scaffold integrations and generate code for yield discovery, the enter/exit/manage transaction lifecycle, multi-chain signing (EVM, Solana, Cosmos, and more), wallet connection, and fee monetization.",
+  "description": "Build apps on the Yield.xyz Earn and Borrow APIs. Scaffold integrations and generate code for yield discovery, the enter/exit/manage transaction lifecycle, supplying collateral and borrowing on Aave V3, SparkLend, Morpho Blue and Lista, multi-chain signing (EVM, Solana, Cosmos, and more), wallet connection, and fee monetization.",
   "author": {
     "name": "Yield.xyz"
   },
@@ -16,7 +16,9 @@
   "keywords": [
     "yield",
     "defi",
-    "sdk",
+    "earn",
+    "borrow",
+    "lending",
     "api",
     "integration",
     "codegen",
@@ -29,7 +31,6 @@
   "tags": [
     "finance",
     "crypto",
-    "sdk",
     "developer-tools"
   ],
   "skills": "./skills/",

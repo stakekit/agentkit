@@ -17,7 +17,7 @@
     {
       "name": "yield-xyz-agentkit-builder",
       "source": "./plugins/yield-xyz-agentkit-builder",
-      "description": "Generate code that integrates the Yield.xyz API into your app."
+      "description": "Generate code that integrates the Yield.xyz Earn and Borrow APIs into your app."
     },
     {
       "name": "yield-xyz-agentkit-privy",

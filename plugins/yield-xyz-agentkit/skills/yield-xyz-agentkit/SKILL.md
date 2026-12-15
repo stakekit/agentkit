@@ -25,6 +25,11 @@ Responsibility splits cleanly on every transaction:
 
 This holds whether signing is human-approved or fully autonomous. Where a human is in the loop, confirm before signing; where the host signs on its own, skip the confirmation and let it run.
 
+**Route to a different skill when:**
+- **Building an app or generating Earn API code** → `yield-xyz-agentkit-earn-builder`.
+- **Building borrowing against collateral** (supply collateral, borrow, repay, health factor) → `yield-xyz-agentkit-borrow-builder`.
+- This skill and the connector skills do not execute Borrow actions.
+
 ---
 
 ## How to Call Tools — Read This First

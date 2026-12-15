@@ -19,14 +19,14 @@
     },
     {
       "name": "yield-xyz-agentkit-builder",
-      "description": "Build applications that integrate the Yield.xyz API — generate integration code for DeFi yield across 85+ networks.",
+      "description": "Build applications that integrate the Yield.xyz Earn and Borrow APIs — generate integration code for DeFi yield across 85+ networks and for borrowing on Aave V3, SparkLend, Morpho Blue and Lista.",
       "category": "development",
       "version": "1.0.0",
       "source": { "type": "local", "path": "./plugins/yield-xyz-agentkit-builder" },
       "author": { "name": "Yield.xyz", "url": "https://yield.xyz" },
       "homepage": "https://docs.yield.xyz",
-      "keywords": ["yield.xyz", "yield xyz", "yield.xyz api", "yield agentkit"],
-      "domains": ["yield.xyz", "docs.yield.xyz", "api.yield.xyz", "dashboard.yield.xyz"]
+      "keywords": ["yield.xyz", "yield xyz", "yield.xyz api", "yield.xyz borrow api", "yield agentkit"],
+      "domains": ["yield.xyz", "docs.yield.xyz", "api.yield.xyz", "borrow.yield.xyz", "dashboard.yield.xyz"]
     },
     {
       "name": "yield-xyz-agentkit-privy",

@@ -160,4 +160,4 @@ The core MCP tools this skill orchestrates:
 
 - [Yield.xyz AgentKit MCP Server](https://mcp.yield.xyz/mcp) — the live tools
 - [Yield.xyz AgentKit Docs](https://docs.yield.xyz/docs/agents-overview) — agentkit reference
-- [Yield.xyz AgentKit × MoonPay Skill](../yield-xyz-agentkit-moonpay/README.md) — full end-to-end skill with wallet signing
+- [Yield.xyz AgentKit × MoonPay Skill](../../../yield-xyz-agentkit-moonpay/skills/yield-xyz-agentkit-moonpay/README.md) — full end-to-end skill with wallet signing
